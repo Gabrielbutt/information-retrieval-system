@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+
+# Data files
+data/raw/*
+!data/raw/README.md
+*.pkl
+*.pkl.bz2
+*.csv
+*.tsv
+*.jsonl
+
+# Model/output artifacts
+models/*
+!models/.gitkeep
+results/generated/*
+*.joblib
+*.pickle
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
